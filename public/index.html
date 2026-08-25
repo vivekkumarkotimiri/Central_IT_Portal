@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Central IT Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/logo.png" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo-section">
+            <img class="logo" src="img/logo.png" alt="TGTRANSCO">
+            <div>
+                <h1>Central IT Portal</h1>
+                <p>TGTRANSCO IT Applications</p>
+            </div>
+        </div>
+
+        <div class="system-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main class="container">
+
+        <section class="welcome">
+
+            <p class="small-title">WELCOME</p>
+
+            <h2>IT Applications Dashboard</h2>
+
+            <p>
+                Centralized access to IT applications and registers
+            </p>
+
+        </section>
+
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search applications..."
+                onkeyup="searchApplications()"
+            >
+
+        </div>
+
+
+        <!-- Applications -->
+        <section class="applications" id="applications">
+            <!-- ITSR  -------->
+             <div class="app-card">
+
+                
+
+                <div class="app-content">
+
+                    <h3>Information Technology Service Register (ITSR)</h3>
+
+                    <p>
+                        Daily record of IT service requests, issues, and resolutions.
+                    </p>
+
+                    <div class="app-info">
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.2:8082/"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+            <!---OCS Inventory-->
+              <div class="app-card">
+
+                
+
+                <div class="app-content">
+
+                    <h3>OCS Inventory</h3>
+
+                    <p>
+                        Centralized inventory management for IT assets and software.
+                    </p>
+
+                    <div class="app-info">
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.2/ocsreports/"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- IT Asset Maintenance -->
+            <div class="app-card">
+
+                
+
+                <div class="app-content">
+
+                    <h3>IT Asset Maintenance Register</h3>
+
+                    <p>
+                        Manage IT assets, maintenance records,
+                        replacements and asset information.
+                    </p>
+
+                    <div class="app-info">
+                        <span>PORT 3000</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.14:3000"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Stock Entry -->
+            <div class="app-card">
+
+              
+                <div class="app-content">
+
+                    <h3>Stock Entry Register</h3>
+
+                    <p>
+                        Manage stock entries, material quantities,
+                        issues and available balances.
+                    </p>
+
+                    <div class="app-info">
+                        <span>PORT 3001</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.14:3001"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Application 3 -->
+            <div class="app-card">
+
+                <div class="app-content">
+
+                    <h3>Gate Pass Register</h3>
+
+                    <p>
+                        Manage material gate passes,
+                        returnable and non-returnable items.
+                    </p>
+
+                    <div class="app-info">
+                        <span>PORT 3002</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.14:3002"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Application 4 -->
+            <div class="app-card">
+
+               
+
+                <div class="app-content">
+
+                    <h3>IT INDENT INFORMATION SYSTEM </h3>
+
+                    <p>
+                        Manage printers, cartridges,
+                        service information and inventory.
+                    </p>
+
+                    <div class="app-info">
+                        <span>PORT 3003</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.14:3003"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+            <!-- Application 5 -->
+            <div class="app-card">
+
+               
+
+                <div class="app-content">
+
+                    <h3>Purchase Order Register</h3>
+
+                    <p>
+                        Ledger & Store System
+                    </p>
+
+                    <div class="app-info">
+                        <span>PORT 3004</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.14:3004"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+             <!-- Application 6 -->
+            <div class="app-card">
+
+               
+
+                <div class="app-content">
+
+                    <h3>Sanction Entry Register</h3>
+
+                    <p>
+                    
+                      Official Record of Sanctions
+                    </p>
+
+                    <div class="app-info">
+                        <span>PORT 3005</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.14:3005"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+              <!-- Application 7 -->
+            <div class="app-card">
+
+               
+
+                <div class="app-content">
+
+                    <h3>Windows OS Upgradation System</h3>
+
+                    <p>
+                      Daily Record of Windows OS Upgradation
+                    </p>
+
+                    <div class="app-info">
+                        <span>PORT 3006</span>
+                        <span class="online">● ONLINE</span>
+                    </div>
+
+                    <a
+                        href="http://192.168.70.14:3006"
+                        class="open-button"
+                        target="_blank"
+                    >
+                        Open Application →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Central IT Portal © 2026
+        </p>
+
+        <p>
+            Server: 192.168.70.14
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
